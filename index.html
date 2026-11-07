@@ -1,36 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to TechMely</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f5f5f5;
-            color: #333;
-            margin: 0;
-            padding: 0;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techmely – Product company from Vietnam</title>
+  <meta name="description" content="Techmely is a product company in Vietnam that designs, builds and operates its own digital products. Lumiriver, a lantern-and-river puzzle game for Android and iOS, is one of our game products.">
+  <link rel="canonical" href="https://techmely.github.io/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Techmely">
+  <meta property="og:title" content="Techmely – Product company from Vietnam">
+  <meta property="og:description" content="We design, build and operate our own digital products. Lumiriver is one of our mobile games.">
+  <meta property="og:url" content="https://techmely.github.io/">
+  <meta property="og:image" content="https://techmely.github.io/assets/techmely-logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://techmely.github.io/#org",
+        "name": "Techmely",
+        "url": "https://techmely.github.io/",
+        "logo": "https://techmely.github.io/assets/techmely-logo.png",
+        "description": "Product company in Vietnam that designs, builds and operates its own digital products, including mobile games.",
+        "email": "techmely.creation@gmail.com",
+        "address": { "@type": "PostalAddress", "addressCountry": "VN" },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "techmely.creation@gmail.com",
+          "availableLanguage": ["English", "Vietnamese"]
         }
-        h1 {
-            color: #e11d48;
-            margin-top: 50px;
-        }
-        p {
-            font-size: 1.2em;
-        }
-        .welcome-container {
-            max-width: 600px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-    </style>
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "Lumiriver",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "GameApplication",
+        "url": "https://techmely.github.io/lumiriver-site/",
+        "image": "https://techmely.github.io/assets/lumiriver/icon-512.webp",
+        "publisher": { "@id": "https://techmely.github.io/#org" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-    <div class="welcome-container">
-        <h1>Welcome to TechMely!</h1>
-        <p>Your journey to tech mastery begins here. Explore our resources, courses, and community to enhance your skills and knowledge.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/techmely-logo.png" alt="" width="36" height="36">Techmely</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#games">Products</a>
+        <a href="#trust">Privacy &amp; Safety</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Product company · Vietnam</span>
+          <h1>We build our own products, <span class="grad">and look after them.</span></h1>
+          <p class="lead">Techmely is a product company. We design, build, publish and operate our own digital products, from idea to long-term updates. Our latest product is Lumiriver, a calm puzzle game for Android and iOS.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#games">See our products</a>
+            <a class="btn btn-ghost" href="#contact">Contact us</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="phone"><img src="/assets/lumiriver/hud.webp" alt="A Lumiriver level: paper lantern boats on a glowing night river" width="600" height="1304"></div>
+          <img class="badge" src="/assets/lumiriver/icon-512.webp" alt="Lumiriver app icon" width="512" height="512">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About Techmely</h2>
+        <p class="section-lead">Techmely is a product company based in Vietnam. We create, publish and operate products under our own name, and we stay responsible for them after launch. Games are one of our product lines, and Lumiriver is our game for Android and iOS.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon" aria-hidden="true">✦</div>
+            <h3>Our own products</h3>
+            <p>Every product is designed, built and published by Techmely, with original mechanics, art and content.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">♥</div>
+            <h3>Fair to users</h3>
+            <p>Clear pricing, optional rewarded ads, and one purchase removes interstitial and banner ads for good.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">◎</div>
+            <h3>Privacy by default</h3>
+            <p>No accounts and no personal profiles. Data stays on the device where possible, and ad personalisation follows user consent.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="alt">
+      <div class="wrap">
+        <h2>Our products</h2>
+        <p class="section-lead">Lumiriver is a game product built and published by Techmely. Every product we ship has its own support page, privacy policy and terms, written in plain language.</p>
+
+        <article class="game">
+          <div>
+            <div class="game-head">
+              <img src="/assets/lumiriver/icon-512.webp" alt="Lumiriver icon" width="76" height="76">
+              <div>
+                <h3>Lumiriver</h3>
+                <span>Mobile game by Techmely · Puzzle · Android &amp; iOS</span>
+              </div>
+            </div>
+            <span class="status">Launching on Google Play</span>
+            <p>Tap a paper lantern boat and watch it glide around a looping river, lending its flames to every lantern of its colour. Plan your moves, light up the whole night and restore a riverside Town of Lights.</p>
+            <ul class="tags">
+              <li>300 solver-checked levels</li>
+              <li>Plays offline</li>
+              <li>7 languages</li>
+              <li>Free · Contains ads · Optional purchases</li>
+            </ul>
+            <div class="game-links">
+              <a href="/lumiriver-site/">Game website</a>
+              <a href="/lumiriver-site/support.html">Support</a>
+              <a href="/lumiriver-site/privacy.html">Privacy policy</a>
+              <a href="/lumiriver-site/terms.html">Terms</a>
+              <a href="/lumiriver-site/data-deletion.html">Data deletion</a>
+            </div>
+          </div>
+          <div class="shots">
+            <div class="phone"><img src="/assets/lumiriver/home.webp" alt="Lumiriver home screen" loading="lazy" width="600" height="1304"></div>
+            <div class="phone"><img src="/assets/lumiriver/hud.webp" alt="Lumiriver gameplay" loading="lazy" width="600" height="1304"></div>
+            <div class="phone"><img src="/assets/lumiriver/win.webp" alt="Lumiriver level complete" loading="lazy" width="600" height="1304"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="trust" class="alt">
+      <div class="wrap">
+        <h2>Privacy, safety and advertising</h2>
+        <p class="section-lead">What we commit to in every Techmely product, including Lumiriver.</p>
+        <ul class="trust-list">
+          <li><strong>Consent before ads</strong><span>Google's User Messaging Platform asks for consent where the law requires it (EEA, UK, Switzerland and US states) before any ad is requested.</span></li>
+          <li><strong>Age-appropriate experience</strong><span>An age check runs on first launch. Younger players only receive non-personalised, family-rated ads.</span></li>
+          <li><strong>Trusted ad partner</strong><span>Ads are served by Google AdMob. Our authorised sellers are listed in <a href="/app-ads.txt">app-ads.txt</a>.</span></li>
+          <li><strong>Your data, your choice</strong><span>Clear privacy policies, a public <a href="/lumiriver-site/data-deletion.html">data deletion page</a> and replies to every request within 30 days.</span></li>
+          <li><strong>Secure purchases</strong><span>Payments are handled entirely by Google Play and the App Store. We never see card details.</span></li>
+          <li><strong>Store policy compliance</strong><span>Our apps follow the Google Play Developer Program Policies and the App Store Review Guidelines.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <div>
+          <h2>Contact</h2>
+          <p class="section-lead">Questions about a game, a purchase, your data or a partnership? Write to us and a real person will answer.</p>
+          <dl>
+            <dt>Company</dt><dd>Techmely</dd>
+            <dt>Email</dt><dd><a href="mailto:techmely.creation@gmail.com">techmely.creation@gmail.com</a></dd>
+            <dt>Location</dt><dd>Vietnam</dd>
+            <dt>Languages</dt><dd>English, Vietnamese</dd>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>Support for players</h3>
+          <p>For help with Lumiriver, visit the <a href="/lumiriver-site/support.html">support page</a>. Include your device model and app version so we can help faster.</p>
+          <p style="margin-top:14px"><a class="btn btn-primary" href="mailto:techmely.creation@gmail.com?subject=Support%20request">Email support</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Techmely. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="/privacy.html">Website privacy</a>
+        <a href="/lumiriver-site/privacy.html">Lumiriver privacy</a>
+        <a href="/lumiriver-site/terms.html">Terms</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+        <a href="mailto:techmely.creation@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
